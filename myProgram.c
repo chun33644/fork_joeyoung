@@ -12,13 +12,13 @@ int main(int argc, char *argv[])
 
 	//Call Link Add
 	//Call Link List
-	int index = 0; 
+	int index = 0;
 	for(index = 10; index > 0; --index)
 	{
 		LinkList_List();
 		result = LinkList_Add(index);
 	}
-	
+
 	for(index = 0; index < 10; ++index)
 	{
 		LinkList_List();
@@ -47,12 +47,12 @@ int main(int argc, char *argv[])
 	printf("\n\n\n");
 
 	*/
-	
+
 	/*
 	printf("Queue Test \n");
 
 	result = Queue_Init();
-	
+
 	for(int runIndex = 0; runIndex < 5; ++runIndex)
 	{
 		for(int index = 0; index < 150; ++index)
@@ -60,7 +60,7 @@ int main(int argc, char *argv[])
 			Queue_Add(index);
 			Queue_Show(SHOW_QUEUE);
 		}
-	
+
 		Queue_Show(SHOW_STATUS);
 
 		for(int index = 0; index < 150; ++index)
@@ -75,7 +75,7 @@ int main(int argc, char *argv[])
 	Queue_Close();
 
 	*/
-	
+
 	/*
 	printf("Stack Test \n");
 
@@ -98,6 +98,7 @@ int main(int argc, char *argv[])
 
 	Stack_Destory(myStack);
 
+    printf("chun test\n");
 	*/
 
 	return 0;
